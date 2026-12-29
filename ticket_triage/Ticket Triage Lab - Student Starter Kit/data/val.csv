@@ -1,0 +1,501 @@
+ticket_id,created_at,channel,customer_type,text,category,priority,difficulty
+VA00408,2026-10-01 01:32,web,regular,"Hello team, I was charged twice for order #13133. Rs 999 was deducted two times from my Axis account.",Billing,High,tier1
+VA00435,2026-10-01 01:53,app,regular,charegd wice waitinng for your reply,Billing,Medium,tier2
+VA00443,2026-10-01 02:10,web,regular,the application carshes every time i open the cart page. please help.,Technical Bug,Medium,tier2
+VA00095,2026-10-01 02:41,web,regular,double pymnt,Billing,Medium,tier2
+VA00295,2026-10-01 04:19,email,regular,"my coupon was applied but the final amount charged is rs 5999, which is incorrect.",Billing,High,tier2
+VA00449,2026-10-01 05:12,app,regular,Notifications keep coming for an order #98092 thatt was delivered last week.,Technical Bug,Low,tier2
+VA00147,2026-10-01 06:21,chat,plus,"Please deliver order #75189 after 6 pm, nobody is home in the day.",Delivery,Low,tier1
+VA00472,2026-10-01 06:26,web,regular,where is my order,Delivery,Medium,tier2
+VA00221,2026-10-01 07:19,email,regular,"Address change cheyyali Guntur ki, order #31620.",Delivery,Low,tier3
+VA00149,2026-10-01 07:40,chat,regular,"Namaste, I want to give feedback about the packaging, it uses too much plastic. Contact me at kiran6@gmail.com.",Other,Low,tier1
+VA00439,2026-10-01 07:52,chat,regular,"Namaste, My order #67077 was supposed to arrive 9 days ago and it has still not come.",Delivery,Medium,tier1
+VA00167,2026-10-01 09:20,chat,regular,What is the expected delivery date for Hyderabad? I want to booking a laptop bag Waiting for your reply,Delivery,Low,tier2
+VA00261,2026-10-01 09:22,email,plus,"Hello team, Delivery partner marked order #65189 as delivered but I never received it. Please help.",Delivery,High,tier1
+VA00157,2026-10-01 09:57,web,plus,i need ordr #53288 delivered before my flight tomorrow morninng it has meidcines for my father,Delivery,Urgent,tier2
+VA00297,2026-10-01 10:49,email,plus,The delivery boy was rude and  asked for extra money to deliver order #827866. Pleas help.,Delivery,High,tier2
+VA00115,2026-10-01 15:19,email,regular,I want to change my saved card details used for payments.,Billing,Low,tier1
+VA00381,2026-10-01 16:57,app,regular,"The laptop bag I received is damaged. I want a full refund, not areplacement.",Refund,Medium,tier2
+VA00067,2026-10-01 18:22,email,regular,"i want to give feedback about the packaging, it uses too much plastic.",Other,Low,tier2
+VA00142,2026-10-01 18:49,web,plus,"Sir, Brilliant, 5 days and still no refund. Take your time, it's only my money.",Refund,Medium,tier3
+VA00223,2026-10-01 19:55,chat,regular,"Sir, Notifications keep coming for an order #53999 that was delivered last week.",Technical Bug,Low,tier1
+VA00313,2026-10-02 00:00,app,regular,I want to change my saved card details used for payments.,Billing,Low,tier1
+VA00280,2026-10-02 03:07,web,regular,"Hello team, Nagpur lo cash on delivery untunda? Contact me at ravi31@gmail.com.",Other,Low,tier3
+VA00273,2026-10-02 06:08,email,plus,"Dear ShopEasy, Notifications keep coming for an booking #75492 that was delivered last week.",Technical Bug,Low,tier1
+VA00056,2026-10-02 06:12,web,regular,"Great, my order #69142 is on a world tour, 3 days and counting. Fantastic delivery.",Delivery,Medium,tier3
+VA00118,2026-10-02 06:52,app,regular,"Wow, charged twice AGAIN for order #69738. Amazing service as always.",Billing,High,tier3
+VA00053,2026-10-02 07:29,app,regular,Why was a convenience fee of Rs 49 added to my purchase #18376? It was not shown before payment. Kindly check.,Billing,Medium,tier1
+VA00182,2026-10-02 07:56,email,plus,double payment,Billing,Medium,tier2
+VA00353,2026-10-02 08:48,app,plus,gift card? Thanks.,Other,Low,tier2
+VA00361,2026-10-02 10:49,email,regular,can i merge my two accounts into one?,Account/Login,Low,tier2
+VA00369,2026-10-02 13:40,chat,regular,Refund for cancelled order #64333 is showing processed but not credited to PhonePe.,Refund,Medium,tier1
+VA00274,2026-10-02 14:37,web,regular,"Hi, How do I delete my account permanently?",Account/Login,Low,tier1
+VA00453,2026-10-02 15:51,app,regular,Gift card dorukutunda? Ma chelli ki ivvali.,Other,Low,tier3
+VA00125,2026-10-02 18:20,email,regular,I was charged twice for booking #47678. Rs 799 was deducted two times from my Kotak account. Kindly check.,Billing,High,tier1
+VA00204,2026-10-02 19:11,email,regular,Can I change the delivery address for order #47203 to my office in Guntur? Contact me at anil94@gmailcom,Delivery,Low,tier2
+VA00213,2026-10-02 20:46,chat,plus,acooutn blockd,Account/Login,Medium,tier2
+VA00432,2026-10-02 22:41,chat,regular,"Dear ShopEasy, My return pickup for purchase #94729 was cancelled three times. I want my money back.",Refund,High,tier1
+VA00216,2026-10-02 22:44,chat,regular,"Dear ShopEasy, My return pickup for order #38331 was cancelled three times. I need my money back. Please help.",Refund,High,tier1
+VA00492,2026-10-03 01:03,email,regular,"Sir, Order #50969 ki payment rendu sarlu cut ayyindi, Rs 1499 rendu times debit ayyindi.",Billing,High,tier3
+VA00075,2026-10-03 05:33,email,regular,Are there any festive sale offers coming next week?,Other,Low,tier1
+VA00207,2026-10-03 08:06,chat,regular,"Hi, Checkout button kaam nahi kar raha website pe. Contact me at divya70@gmail.com.",Technical Bug,High,tier3
+VA00047,2026-10-03 08:36,email,regular,"Order #93654 ki payment rendu sarlu cut ayyindi, Rs 3499 rendu times debit ayyindi.",Billing,High,tier3
+VA00063,2026-10-03 10:59,chat,plus,It has been 30 days and my refund of Rs 3499 is still pending. This is my salary money. Contact me at priya8@gmail.com.,Refund,Urgent,tier1
+VA00176,2026-10-03 11:46,app,regular,"I need to return the smart watch, it does not fit. How do I start a return?",Refund,Low,tier1
+VA00336,2026-10-03 12:34,email,plus,a pcrsah,Technical Bug,Medium,tier2
+VA00352,2026-10-03 13:06,app,regular,My account got blocked after I entered the wrong password. Please unblock it. Contact me at kiran51@gmail.com.,Account/Login,Medium,tier1
+VA00402,2026-10-03 15:00,web,regular,i got someone else's package instead of my phone case,Delivery,Medium,tier2
+VA00318,2026-10-03 15:59,web,regular,"Namaste, I want to give feedback about the packaging, it uses too much plastic.",Other,Low,tier1
+VA00078,2026-10-03 16:22,email,plus,Refundd for cancelled order #79111 is showing processed but not crdited to ICICI.,Refund,Medium,tier2
+VA00081,2026-10-03 17:17,web,regular,"Sirf Rs 200 refund diya, baaki paisa kahan gaya? order #78318.",Refund,High,tier3
+VA00202,2026-10-03 17:30,chat,regular,where is my order,Delivery,Medium,tier2
+VA00364,2026-10-03 18:49,app,regular,"Hello, Why was a convenience fee of Rs 49 added to my purchase #50272? It was not shown before payment. Kindly check.",Billing,Medium,tier1
+VA00158,2026-10-03 18:56,email,regular,The tracking for order #14758 has not updated for 6 days. Where is my study table?,Delivery,Medium,tier1
+VA00450,2026-10-03 20:32,email,regular,Checkout button kaam nahi kar raha website pe.,Technical Bug,High,tier3
+VA00080,2026-10-03 20:52,app,regular,"Namaste, The app crashes every time I open the cart page.",Technical Bug,Medium,tier1
+VA00145,2026-10-03 21:41,web,regular,Is cash on delivery available in Hyderabad?,Other,Low,tier1
+VA00283,2026-10-03 22:14,email,regular,"Hello, How do I delete my account permanently?",Account/Login,Low,tier1
+VA00312,2026-10-03 23:50,web,plus,"Refund inka raaledu, 2 days ayyindi return chesi.",Refund,Medium,tier3
+VA00411,2026-10-04 00:55,email,regular,"Namaste, My return pickup for order #33781 was cancelled three times. I want my money back. Waiting for your reply.",Refund,High,tier1
+VA00208,2026-10-04 01:59,web,regular,I was charged twice for order #58845. Rs 799 was deducted two times from my Paytm account.,Billing,High,tier1
+VA00468,2026-10-04 03:57,email,regular,why was a convenience fee of rs 49 added to my booking #66053? it was not shown before payment.,Billing,Medium,tier2
+VA00441,2026-10-04 06:30,web,plus,"Refund inka raaledu, 11 days ayyindi return chesi. Kindly check.",Refund,Medium,tier3
+VA00188,2026-10-04 08:44,app,regular,Payment failed but money got debited from ICICI. purchase #26178 is not showing in my account.,Billing,High,tier1
+VA00124,2026-10-04 11:49,app,plus,"Thanks for the OTP that never arrives. Really secure, I can't even log in myself.",Account/Login,Medium,tier3
+VA00321,2026-10-04 12:49,chat,plus,i was charged twice for booking #88886. rs 1299 was deducted two times from my kotak account. please help.,Billing,High,tier2
+VA00379,2026-10-04 13:44,email,regular,"Hello team, Delivery partner marked order #66688 as delivered but I never received it.",Delivery,High,tier1
+VA00074,2026-10-04 15:19,chat,regular,Delivery partner marked order #52852 as delivered but I never received it.,Delivery,High,tier1
+VA00368,2026-10-04 18:09,app,regular,incorrect bill amt Pleasehlep.,Billing,Medium,tier2
+VA00126,2026-10-04 18:28,web,regular,How do I delete my account permanently?,Account/Login,Low,tier1
+VA00200,2026-10-04 18:38,web,regular,want refund,Refund,Medium,tier2
+VA00232,2026-10-04 18:46,chat,plus,"Good morning, Account delete kaise karu? Waiting for your reply.",Account/Login,Low,tier3
+VA00238,2026-10-04 18:48,app,regular,"Nice update, now the mobile app crashes faster than before.",Technical Bug,Medium,tier3
+VA00437,2026-10-04 19:13,web,regular,"Please deliver booking #19720 after 6 pm, nobody is home in the day.",Delivery,Low,tier1
+VA00173,2026-10-04 21:14,web,regular,"Great, my order #38089 is on a world tour, 10 days and counting. Fantastic delivery.",Delivery,Medium,tier3
+VA00222,2026-10-04 23:20,app,regular,the box of order #43065 was open and the mixerg rinder was missingg contact me aat divya58@gmailcom,Delivery,High,tier2
+VA00320,2026-10-05 01:07,web,regular,"checkout button is not working on the website, i tried chrome and firefox.",Technical Bug,High,tier2
+VA00071,2026-10-05 04:40,app,regular,"Good morning, I was charged twice for booking #19632. Rs 5999 was debited two times from my PhonePe account.",Billing,High,tier1
+VA00087,2026-10-05 05:18,web,regular,Wishlist items disappear after I log out and log in again.,Technical Bug,Medium,tier1
+VA00012,2026-10-05 05:37,web,regular,where is my purchase,Delivery,Medium,tier2
+VA00253,2026-10-05 07:05,email,plus,Are thee any festiev sale offers coming next week? Kindly check.,Other,Low,tier2
+VA00091,2026-10-05 07:37,chat,regular,"Namaste, Why was a convenience fee of Rs 49 added to my order #90257? It was not shown before payment.",Billing,Medium,tier1
+VA00181,2026-10-05 08:33,email,plus,"Namaste, Please add more sizes for the saree.",Other,Low,tier1
+VA00220,2026-10-05 09:07,chat,regular,i was charged twice for booking #75027 rs 999 was deductedtwo timesfromm y icici account,Billing,High,tier2
+VA00046,2026-10-05 13:51,email,regular,Hyderabad lo cash on delivery untunda?,Other,Low,tier3
+VA00345,2026-10-05 14:32,web,regular,checkout not working Contact me at priya15@gmail.com.,Technical Bug,Medium,tier2
+VA00407,2026-10-05 15:06,web,regular,"Someone changed my account email and phone number. My account is hacked, please lock it now. Waiting for your reply.",Account/Login,Urgent,tier1
+VA00463,2026-10-05 17:02,chat,regular,The tracking for order #16453 has not updated for 7 days. Where is my smart watch?,Delivery,Medium,tier1
+VA00495,2026-10-05 17:16,chat,plus,charged twice i ened this solvd imemdiately.,Billing,High,tier2
+VA00154,2026-10-05 17:53,app,regular,"Order #44907 ki payment rendu sarlu cut ayyindi, Rs 199 rendu times debit ayyindi.",Billing,High,tier3
+VA00309,2026-10-05 18:24,web,regular,I want to return the ukrta set it does not fit How do I star a return?,Refund,Low,tier2
+VA00314,2026-10-05 18:34,email,regular,How long does a refund take to reach a SBI account?,Refund,Low,tier1
+VA00431,2026-10-05 19:28,web,regular,"Hello team, I want to return the LED bulb pack, it does not fit. How do I start a return? Contact me at kiran82@gmail.com.",Refund,Low,tier1
+VA00062,2026-10-05 19:53,email,regular,Refund for cancelled order #84850 is showing processed but not credited to SBI.,Refund,Medium,tier1
+VA00291,2026-10-05 20:40,app,regular,Pleasea dd more sizes fort he ofice chair.,Other,Low,tier2
+VA00236,2026-10-05 23:03,web,regular,"Hello team, I want to update my phone number from my old number to 9303737963.",Account/Login,Low,tier1
+VA00284,2026-10-06 02:19,app,regular,"Namaste, purchase #18521 ki payment rendu sarlu cut ayyindi, Rs 499 rendu times debit ayyindi. Contact me at priya85@gmail.com.",Billing,High,tier3
+VA00445,2026-10-06 03:01,app,plus,"Mera backpack abhi tak nahi aaya, tracking bhi update nahi ho raha.",Delivery,Medium,tier3
+VA00500,2026-10-06 05:08,chat,regular,EMI option was selected but full amount Rs 2199 was charged on my credit card.,Billing,High,tier1
+VA00089,2026-10-06 05:36,email,regular,"Dear ShopEasy, The app is very slow after the latest update and images do not load.",Technical Bug,Medium,tier1
+VA00159,2026-10-06 05:39,email,regular,payment page shows error 500 and i cannot place any order. kindly check.,Technical Bug,High,tier2
+VA00355,2026-10-06 05:43,email,plus,"The mixer grinder I received is damaged. I want a full refund, not a replacement. Kindly check.",Refund,Medium,tier1
+VA00349,2026-10-06 05:48,app,regular,Thank you for the quick help yesterday the support agent was very nice,Other,Low,tier2
+VA00010,2026-10-06 06:59,app,plus,Your customer care number is always busy Is there any other way to reach you? Thanks,Other,Medium,tier2
+VA00391,2026-10-06 07:41,app,regular,"my coupon was applied but the final amount charged is rs 1299, which is wrong.",Billing,Medium,tier2
+VA00324,2026-10-06 10:14,app,regular,"Namaste, Mera kurta set abhi tak nahi aaya, tracking bhi update nahi ho raha.",Delivery,Medium,tier3
+VA00377,2026-10-06 10:56,email,regular,Please add more sizes for the saree.,Other,Low,tier1
+VA00073,2026-10-06 11:59,email,regular,Superb! Delivered status and no parcel. Is it invisible? Waiting for your reply.,Delivery,High,tier3
+VA00271,2026-10-06 13:16,app,regular,i want to update my phone number frmo my old number to 912297274. waiting for yourreply.,Account/Login,Low,tier2
+VA00178,2026-10-06 14:42,email,plus,"Hello team, Sirf Rs 200 refund diya, baaki paisa kahan gaya? Order #81941.",Refund,High,tier3
+VA00370,2026-10-06 15:32,app,regular,"EMI option was selected but full amount Rs 1299 was charged on my credit card. Please fix this today, it is very urgent.",Billing,Urgent,tier1
+VA00215,2026-10-06 16:19,email,regular,"Namaste, Delivery partner marked order #89557 as delivered but I never got it.",Delivery,High,tier1
+VA00227,2026-10-06 17:26,web,regular,emi option was selected but full amount rs 199 was charged on my credit card.,Billing,High,tier2
+VA00474,2026-10-06 20:04,app,plus,cash debited oredr not placced,Billing,Medium,tier2
+VA00394,2026-10-06 20:30,app,regular,I received someone else's package instead of my kurta set.,Delivery,Medium,tier1
+VA00129,2026-10-06 21:20,web,regular,i am not receiving the otp on my numbre 9901794746 so i cannot log in.,Account/Login,Medium,tier2
+VA00076,2026-10-06 23:10,web,plus,"the whole mobil eapp is down, nothing loads for me and my friends in nagpur.",Technical Bug,Urgent,tier2
+VA00128,2026-10-06 23:50,email,regular,Refund for cancelled booking #17415 is showing processed bt not credited to PhonePe.,Refund,Medium,tier2
+VA00084,2026-10-07 00:08,chat,regular,i forgot my password and the reset link is not coming to anil92@gmail.com. kindly check.,Account/Login,Medium,tier2
+VA00166,2026-10-07 00:40,chat,regular,double payment Please help.,Billing,Medium,tier2
+VA00150,2026-10-07 02:27,chat,regular,How long does a refund take to reach a SBI account?,Refund,Low,tier1
+VA00146,2026-10-07 04:05,app,regular,where is my order kindly chec.k,Delivery,Medium,tier2
+VA00092,2026-10-07 07:18,chat,regular,"Hello, The application is very slow after the latest update and images do not load.",Technical Bug,Medium,tier1
+VA00469,2026-10-07 14:18,web,regular,The app is very slow after the latest update and images do not load. Please help.,Technical Bug,Medium,tier1
+VA00347,2026-10-07 17:48,web,plus,"Hello, Mera saree abhi tak nahi aaya, tracking bhi update nahi ho raha.",Delivery,Medium,tier3
+VA00331,2026-10-07 18:15,email,regular,EMI option was selected but full amount Rs 1299 was charged on my credit card. Fix this NOW.,Billing,Urgent,tier1
+VA00031,2026-10-07 18:47,chat,regular,the tracking for order #87643 has not updated for 2 days where is my smart watch?,Delivery,Medium,tier2
+VA00436,2026-10-07 19:40,web,regular,"Dear ShopEasy, Payment failed but cash got debited from PhonePe. booking #51819 is not showing in my account.",Billing,High,tier1
+VA00136,2026-10-07 19:45,app,plus,"Good morning, Payment failed but money got debited from PhonePe. Order #82691 is not showing in my account. Waiting for your reply.",Billing,High,tier1
+VA00017,2026-10-08 00:08,web,regular,Why was a convenience fee ofRs 49 added to my order #25535? It was not shown before payment.,Billing,Medium,tier2
+VA00294,2026-10-08 00:18,chat,regular,"Hello, My account got blocked after I entered the incorrect password. kindly unblock it.",Account/Login,Medium,tier1
+VA00127,2026-10-08 01:52,chat,regular,"Address change cheyyali Chennai ki, order #91694.",Delivery,Low,tier3
+VA00338,2026-10-08 03:20,app,regular,"Hello, I returned the office chair 5 days ago but the refund of Rs 999 has not come yet. Contact me at divya61@gmail.com.",Refund,Medium,tier1
+VA00169,2026-10-08 04:41,chat,plus,"thank you for the quickhelp yesterday, the spuport agent was verynice. contact me at sneha98@gmail.com.",Other,Low,tier2
+VA00039,2026-10-08 04:52,app,plus,purchase not came,Delivery,Medium,tier2
+VA00072,2026-10-08 10:45,app,plus,The delivery boy was rude and asked for extra money to deliver order #21893. I need this solved immediately.,Delivery,Urgent,tier1
+VA00414,2026-10-08 11:42,email,regular,"Good morning, My order #13837 was supposed to arrive 2 days ago and it has still not come.",Delivery,Medium,tier1
+VA00308,2026-10-08 16:26,app,regular,Notifications keep coming for an order #59198 that was delivered last week.,Technical Bug,Low,tier1
+VA00086,2026-10-08 18:27,web,regular,"Sir, Can I change the delivery address for order #95253 to my office in Hyderabad?",Delivery,Low,tier1
+VA00134,2026-10-08 19:59,chat,regular,"Sirf Rs 200 refund diya, baaki paisa kahan gaya? Order #94064.",Refund,High,tier3
+VA00231,2026-10-08 23:07,chat,regular,error5 00,Technical Bug,Medium,tier2
+VA00211,2026-10-09 01:43,chat,regular,"Hello, Thanks for the OTP that never arrives. Really secure, I can't even log in myself.",Account/Login,Medium,tier3
+VA00419,2026-10-09 02:57,app,regular,Checkout button kaam nahi kar raha website pe.,Technical Bug,High,tier3
+VA00180,2026-10-09 03:49,app,regular,"Dear ShopEasy, Superb! Delivered status and no parcel. Is it invisible? Waiting for your reply.",Delivery,High,tier3
+VA00026,2026-10-09 09:44,web,plus,"Namaste, Someone made three purchases with my saved card without my permission. Total Rs 2199. Please block it.",Billing,Urgent,tier1
+VA00114,2026-10-09 11:48,chat,regular,Superb! Delivered status and no parcel. Is it invisible?,Delivery,High,tier3
+VA00315,2026-10-09 12:07,chat,plus,the app is very slow after the latest update an images do noot load. contact me at anil9@8gmail.com.,Technical Bug,Medium,tier2
+VA00455,2026-10-09 12:42,chat,regular,"Sirf Rs 200 refund diya, baaki paisa kahan gaya? Order #78137.",Refund,High,tier3
+VA00483,2026-10-09 13:49,email,regular,"Namaste, My coupon was applied but the final amount charged is Rs 1499, which is incorrect. Waiting for your reply.",Billing,Medium,tier1
+VA00416,2026-10-09 14:30,email,regular,charge tice,Billing,Medium,tier2
+VA00160,2026-10-09 15:20,chat,regular,"Checkout button is not working on the website, I tried Chrome and Firefox. Thanks.",Technical Bug,High,tier1
+VA00041,2026-10-09 16:55,email,regular,"Dear ShopEasy, Superb! Delivered status and no parcel. Is it invisible? Waiting for your reply.",Delivery,High,tier3
+VA00422,2026-10-09 20:33,web,regular,wheer is my ordr,Delivery,Medium,tier2
+VA00292,2026-10-09 22:13,web,plus,"Hi, Love how my Rs 1499 just vanished from ICICI. Great job, ShopEasy.",Billing,High,tier3
+VA00464,2026-10-09 22:16,app,plus,The box of order #86536 was open and the smart watch was missing.,Delivery,High,tier1
+VA00040,2026-10-09 23:22,web,plus,"Hello, The tracking for order #85503 has not updated for 6 days. Where is my running shoes? Waiting for your reply.",Delivery,Medium,tier1
+VA00403,2026-10-10 02:26,app,regular,Delivered ani chupistundi kani naaku parcel raledu.,Delivery,High,tier3
+VA00382,2026-10-10 02:52,email,regular,"Hi, I got someone else's package instead of my saree.",Delivery,Medium,tier1
+VA00442,2026-10-10 04:46,email,plus,Payment page shows error 500 and I cannot place any order.,Technical Bug,High,tier1
+VA00488,2026-10-10 07:16,app,regular,"i want to return the kurta set, it does not fit. how do i start a return? please help.",Refund,Low,tier2
+VA00205,2026-10-10 07:23,app,plus,"Hi support, Can I get the refund as store credit instead of bank transfer? Contact me at sneha95@gmail.com.",Refund,Low,tier1
+VA00330,2026-10-10 12:02,email,regular,Please explain the extra charges in my last bill for booking #70439. Kindly check.,Billing,Low,tier1
+VA00007,2026-10-10 14:28,email,regular,seller enquiry,Other,Low,tier2
+VA00070,2026-10-10 14:38,app,plus,"Someone changed my account email and phone number. My account is hacked, please lock it now.",Account/Login,Urgent,tier1
+VA00049,2026-10-10 15:02,app,plus,Password bhool gaya aur reset link nahi aa raha.,Account/Login,Medium,tier3
+VA00277,2026-10-10 15:13,chat,plus,The app crashes every time I open the cart page. Contact me at ravi40@gmail.com.,Technical Bug,Medium,tier1
+VA00060,2026-10-10 15:43,app,regular,"Dear ShopEasy, Can I change the delivery address for booking #63686 to my office in Guntur? My rent is due tomorrow and I need this money.",Delivery,Medium,tier1
+VA00065,2026-10-10 16:17,chat,regular,"Hi, booking #87676 ki payment rendu sarlu cut ayyindi, Rs 349 rendu times debit ayyindi.",Billing,High,tier3
+VA00448,2026-10-10 16:39,email,regular,My order #77705 was supposed to arrive 8 days ago and it has still not come. Please help.,Delivery,Medium,tier2
+VA00288,2026-10-10 19:19,app,regular,The delivery boy was rude and asked for extra money to deliver order #17744.,Delivery,High,tier1
+VA00108,2026-10-10 20:15,app,plus,Account delete kaise karu?,Account/Login,Low,tier3
+VA00045,2026-10-10 20:20,app,plus,"Sir, OTP raavatledu, login avvatledu. Waiting for your reply.",Account/Login,Medium,tier3
+VA00113,2026-10-10 21:18,chat,regular,"Sir, Seller banna hai ShopEasy pe, kisse baat karu?",Other,Low,tier3
+VA00137,2026-10-10 22:43,chat,plus,double payment contact me at ravi92@gmail.com.,Billing,Medium,tier2
+VA00016,2026-10-11 01:28,app,plus,"study table return cheyyali, size saripoledu.",Refund,Low,tier3
+VA00367,2026-10-11 02:12,app,regular,app vey slow,Technical Bug,Medium,tier2
+VA00191,2026-10-11 02:29,web,plus,The box of booking #10145 was open and the bluetooth earbuds was missing.,Delivery,High,tier1
+VA00257,2026-10-11 04:39,app,regular,Deliveyr partner marked purchase #93925 as deliverred but I never received it,Delivery,High,tier2
+VA00131,2026-10-11 06:45,chat,regular,aocunt blockked,Account/Login,Medium,tier2
+VA00199,2026-10-11 07:28,chat,regular,can i merge my two accounts intoone?,Account/Login,Low,tier2
+VA00461,2026-10-11 08:18,email,plus,I forgot my password and the reset link is not coming to divya42@gmail.com.,Account/Login,Medium,tier2
+VA00153,2026-10-11 11:40,chat,regular,My purchase #59989 was supposed to reach me 12 days ago and it has still not come,Delivery,Medium,tier2
+VA00478,2026-10-11 13:06,app,regular,"Dear ShopEasy, Can I get the refund as store credit instead of bank transfer?",Refund,Low,tier1
+VA00184,2026-10-11 14:32,chat,regular,My order #40579 was supposed to arrive 10 days ago and it has still not come.,Delivery,Medium,tier1
+VA00310,2026-10-11 15:09,app,plus,I want to change my saved card details used for payments. Kindly check.,Billing,Low,tier1
+VA00085,2026-10-11 15:43,web,regular,EMI option was selected but full amount Rs 1299 was charged on my credit card.,Billing,High,tier1
+VA00059,2026-10-11 15:44,app,regular,"Good morning, Great, my booking #82849 is on a world tour, 12 days and counting. Fantastic delivery. Thanks.",Delivery,Medium,tier3
+VA00335,2026-10-11 17:18,web,plus,"Hello team, The application is very slow after the latest update and images do not load. Thanks.",Technical Bug,Medium,tier1
+VA00337,2026-10-11 18:02,email,regular,"Dear ShopEasy, Refund for cancelled booking #19127 is showing processed but not credited to HDFC.",Refund,Medium,tier1
+VA00300,2026-10-11 18:39,chat,regular,"Thanks for the OTP that never arrives. Really secure, I can't even log in myself.",Account/Login,Medium,tier3
+VA00152,2026-10-11 18:58,chat,regular,"pl sdeliver order #13105 after 6 pm, nobody is home in the day.p lease help.",Delivery,Low,tier2
+VA00399,2026-10-11 20:16,chat,regular,"I want to return the smart watch, it does not fit. How do I start a return? Thanks.",Refund,Low,tier1
+VA00094,2026-10-11 21:01,web,plus,I received someone else's package instead of my office chair.,Delivery,Medium,tier1
+VA00117,2026-10-11 21:17,chat,plus,acuon blcoked,Account/Login,Medium,tier2
+VA00036,2026-10-11 21:40,app,regular,"Hi, My account got blocked after I entered the wrong password. please unblock it.",Account/Login,Medium,tier1
+VA00400,2026-10-11 23:02,web,regular,parcel late,Delivery,Medium,tier2
+VA00454,2026-10-11 23:15,email,plus,"Dear ShopEasy, Can I get the refund as store credit instead of bank transfer? I need this solved immediately.",Refund,Medium,tier1
+VA00179,2026-10-11 23:29,web,regular,"Hi, The saree I received is damaged. I want a full refund, not a replacement.",Refund,Medium,tier1
+VA00405,2026-10-12 00:31,email,plus,order not came,Delivery,Medium,tier2
+VA00459,2026-10-12 00:57,chat,plus,"Hi support, Payment failed but money got debited from HDFC. order #52726 is not showing in my account.",Billing,High,tier1
+VA00438,2026-10-12 01:57,app,plus,i need to change  mysaved card details used for payments.,Billing,Low,tier2
+VA00228,2026-10-12 02:57,app,plus,"My coupon was applied but the final amount chargde is Rs 499, wich is wrong.",Billing,Medium,tier2
+VA00030,2026-10-12 04:13,chat,plus,"Seller banna hai ShopEasy pe, kisse baat karu? Waiting for your reply.",Other,Low,tier3
+VA00224,2026-10-12 09:57,web,regular,Is cash on delivery available in Vijayawada? Thanks.,Other,Low,tier1
+VA00481,2026-10-12 10:19,email,regular,money debiteed order not placed,Billing,Medium,tier2
+VA00229,2026-10-12 11:20,app,plus,"Address change cheyyali Warangal ki, order #66309.",Delivery,Low,tier3
+VA00396,2026-10-12 13:08,email,regular,cant login,Account/Login,Medium,tier2
+VA00165,2026-10-12 14:47,web,regular,Superb! Delivered status and no parcel. Is it invisible?,Delivery,High,tier3
+VA00005,2026-10-12 14:50,chat,regular,payment page shows error 500 and i cannot place any order.,Technical Bug,High,tier2
+VA00004,2026-10-12 15:02,web,regular,"Order #67724 ki payment rendu sarlu cut ayyindi, Rs 799 rendu times debit ayyindi.",Billing,High,tier3
+VA00493,2026-10-12 15:15,chat,plus,I want to update my phone number fro mmy old number to 9884639629. Thanks.,Account/Login,Low,tier2
+VA00470,2026-10-12 16:28,app,plus,Why was a convenience fee of Rs 49 added to my order ##65752? It was not shown bfeore paymment.,Billing,Medium,tier2
+VA00230,2026-10-12 22:33,app,regular,"Great, my order #92721 is on a world tour, 11 days and counting. Fantastic delivery. Contact me at kiran8@gmail.com.",Delivery,Medium,tier3
+VA00090,2026-10-13 00:47,email,regular,how long does a refund take to reach a icici account? i need this solved immediately.,Refund,Medium,tier2
+VA00018,2026-10-13 01:24,email,regular,"Namaste, Login with Google is not working, it keeps going back to the sign-in page. Thanks.",Account/Login,Medium,tier1
+VA00476,2026-10-13 02:21,email,regular,"My coupon was applied but the final amout chaarged is Rs 49, which is incorrect. Please help.",Billing,Medium,tier2
+VA00425,2026-10-13 03:54,email,regular,Password bhool gaya aur reset link nahi aa raha.,Account/Login,Medium,tier3
+VA00217,2026-10-13 07:53,web,plus,the box of booking #13038 was open and the mixer grinder was missing,Delivery,High,tier2
+VA00440,2026-10-13 08:55,app,plus,"Dear ShopEasy, Thanks for the OTP that never arrives. Really secure, I can't even log in myself.",Account/Login,Medium,tier3
+VA00466,2026-10-13 13:42,web,plus,"Hello team, Great, my booking #12144 is on a world tour, 2 days and counting. Fantastic delivery.",Delivery,Medium,tier3
+VA00340,2026-10-13 14:10,web,plus,I want to change my aved card details used for paymnts.,Billing,Low,tier2
+VA00023,2026-10-13 16:31,chat,regular,"The pressure cooker I received is damaged. I would like a full refund, not a replacement.",Refund,Medium,tier2
+VA00302,2026-10-13 16:32,email,plus,I was charged twice for order #11537. Rs 5999 was cut two times from my SBI account. Waiting for your reply.,Billing,High,tier1
+VA00262,2026-10-13 17:16,app,regular,"i want to return the study table, it does not fit. how do i start a return? thanks.",Refund,Low,tier2
+VA00172,2026-10-13 18:30,web,regular,Dark mode text is not eradable on the order details screne. Please help.,Technical Bug,Low,tier2
+VA00255,2026-10-13 19:49,web,regular,how long does a refund take to reah a icici account?,Refund,Low,tier2
+VA00279,2026-10-13 20:53,chat,regular,where smy order,Delivery,Medium,tier2
+VA00008,2026-10-13 20:59,web,regular,"Hello, Love the new feature where checkout just doesn't work.",Technical Bug,High,tier3
+VA00358,2026-10-13 23:27,web,regular,Delivery partner marked purchase #36330 as delivered but I never received it.,Delivery,High,tier1
+VA00497,2026-10-13 23:29,web,regular,"saree return cheyyali, size saripoledu.",Refund,Low,tier3
+VA00303,2026-10-14 01:13,email,regular,"Hello, Why was a convenience fee of Rs 49 added to my order #63672? It was not shown before payment. Contact me at sneha21@gmail.com.",Billing,Medium,tier1
+VA00412,2026-10-14 01:18,chat,regular,I want to update my phone number from my old number to 9124359906.,Account/Login,Low,tier1
+VA00326,2026-10-14 03:22,web,regular,My invoice for booking #16688 shows Rs 3499 but the price on the mobile app was lower. Please correct the bill. Contact me at anil39@gmail.com.,Billing,High,tier1
+VA00317,2026-10-14 03:32,app,regular,I was charged twice for order #43751. Rs 999 was deducted two times from my Axis account.,Billing,High,tier1
+VA00376,2026-10-14 04:19,chat,regular,"Sir, Do you sell gift cards? I want to gift one to my sister. Waiting for your reply.",Other,Low,tier1
+VA00290,2026-10-14 04:22,chat,regular,I want to update my phone number from my old number to 9294619399,Account/Login,Low,tier2
+VA00111,2026-10-14 04:23,web,plus,"Dear ShopEasy, My account got blocked after I entered the wrong password. pls unblock it.",Account/Login,Medium,tier1
+VA00392,2026-10-14 07:53,chat,regular,the application crashes every time i open the cart page. waiting for your reply.,Technical Bug,Medium,tier2
+VA00151,2026-10-14 07:57,app,regular,i returned the offce char 7 days ago but the refund of rs 1299 has not come yet. thaanks.,Refund,Medium,tier2
+VA00319,2026-10-14 08:30,email,regular,"Dear ShopEasy, Login with Google is not working, it keeps going back to the sign-in page. Please help.",Account/Login,Medium,tier1
+VA00144,2026-10-14 14:24,app,regular,I got someone else's package instead of my smart watch. Please help.,Delivery,Medium,tier2
+VA00307,2026-10-14 15:56,email,plus,How do I delete my account permanently?,Account/Login,Low,tier1
+VA00218,2026-10-14 16:04,chat,plus,double payment,Billing,Medium,tier2
+VA00088,2026-10-14 16:22,web,regular,pls explain the extra charges in my last bill for order #59580.,Billing,Low,tier2
+VA00241,2026-10-14 17:05,web,regular,"Sir, Can I get a GST invoice for my order #47344? I need it for office reimbursement. Please fix this today, it is very urgent.",Billing,Medium,tier1
+VA00380,2026-10-14 18:30,app,regular,op no coming,Account/Login,Medium,tier2
+VA00248,2026-10-14 20:17,web,regular,Can I merge my two accounts into one?,Account/Login,Low,tier1
+VA00021,2026-10-14 20:28,email,regular,"Dear ShopEasy, Seller banna hai ShopEasy pe, kisse baat karu?",Other,Low,tier3
+VA00132,2026-10-14 20:36,web,regular,Can I merge my two accounts into one? My rent is due tomorrow and I need this money.,Account/Login,Medium,tier1
+VA00428,2026-10-14 21:47,web,regular,"Someone changed my account email and phone number. My account is hacked, please lock it now.",Account/Login,Urgent,tier1
+VA00209,2026-10-15 02:56,chat,regular,Your customer care number is always busy Is there any other way to reach you?,Other,Medium,tier2
+VA00332,2026-10-15 03:06,email,regular,"Good morning, Love how my Rs 1499 just vanished from GPay. Great job, ShopEasy.",Billing,High,tier3
+VA00306,2026-10-15 04:05,app,plus,refund not recieved,Refund,Medium,tier2
+VA00138,2026-10-15 04:52,app,plus,"Hi support, backpack return cheyyali, size saripoledu.",Refund,Low,tier3
+VA00490,2026-10-15 06:40,chat,plus,Can I change the delivery address for order #34772 to my office in Guntur?,Delivery,Low,tier1
+VA00013,2026-10-15 08:15,chat,regular,i want to become a seller on shopeasy. who hsould i contaact?,Other,Low,tier2
+VA00350,2026-10-15 09:21,app,regular,the box of order #20622 was open and the trimmer was missing.,Delivery,High,tier2
+VA00327,2026-10-15 10:40,app,regular,I was charged twice for booking #69664. Rs 199 was deducted two times from my SBI account.,Billing,High,tier1
+VA00048,2026-10-15 11:10,chat,regular,My invoice for order #91719 shows Rs 1499 but the price on the app was lower. Please correct the bill.,Billing,Medium,tier2
+VA00069,2026-10-15 11:59,email,plus,payment failed but money got debited from paytm. order#40284 is not showing in my account. waiting fr your reply.,Billing,High,tier2
+VA00328,2026-10-15 13:25,web,regular,My account got blcked after I entered the wrong pasword. kindly unblock it.,Account/Login,Medium,tier2
+VA00042,2026-10-15 14:35,chat,plus,"Hi support, Are there any festive sale offers coming next week?",Other,Low,tier1
+VA00282,2026-10-15 17:09,chat,regular,want refund,Refund,Medium,tier2
+VA00339,2026-10-15 19:12,chat,plus,emi option was selected but full amount rs 499 was chargedo n my credit card. contact me at  divy42@gmail.com.,Billing,High,tier2
+VA00480,2026-10-15 21:20,web,regular,"Please deliver order #72451 after 6 pm, nobody is home in the day.",Delivery,Low,tier1
+VA00100,2026-10-15 21:58,web,regular,"The school bag I received is broken. I want a full refund, not a replacement.",Refund,Medium,tier1
+VA00263,2026-10-15 23:25,email,plus,i am not receiving the otp on my number 9844891730 so i cannot log in.,Account/Login,Medium,tier2
+VA00233,2026-10-16 00:07,chat,regular,"Dear ShopEasy, The whole mobile app is down, nothing loads for me and my friends in Chennai. Kindly check.",Technical Bug,Urgent,tier1
+VA00068,2026-10-16 00:53,email,regular,please explain the extra charges in my last bill for booking #34912.,Billing,Low,tier2
+VA00139,2026-10-16 01:02,web,regular,App open cheste cart page lo crash avutundi.,Technical Bug,Medium,tier3
+VA00484,2026-10-16 02:22,chat,regular,order not came,Delivery,Medium,tier2
+VA00373,2026-10-16 02:41,email,plus,Please explain the extra charges in my last bill for order #57840.,Billing,Low,tier1
+VA00027,2026-10-16 05:38,email,regular,acount blocked Contact me at priya20@gmailcom,Account/Login,Medium,tier2
+VA00170,2026-10-16 08:25,chat,regular,checkout not working waitingfor your reply.,Technical Bug,Medium,tier2
+VA00371,2026-10-16 08:48,app,regular,"Hi, booking #81733 ki payment rendu sarlu cut ayyindi, Rs 1299 rendu times debit ayyindi. Thanks.",Billing,High,tier3
+VA00423,2026-10-16 08:52,email,regular,"Sir, Can I change the delivery address for order #51286 to my office in Nagpur?",Delivery,Low,tier1
+VA00240,2026-10-16 09:07,email,regular,my invoice for order ##52430 shows rs 999 but the price on the app wasl ower. please correct the bill.,Billing,Medium,tier2
+VA00244,2026-10-16 12:15,chat,regular,I received someone else's package instead of my smart watch.,Delivery,Medium,tier1
+VA00269,2026-10-16 13:14,app,regular,want refud,Refund,Medium,tier2
+VA00264,2026-10-16 17:23,chat,regular,I want to return the school bag it does not fit How do I start a return?,Refund,Low,tier2
+VA00401,2026-10-16 18:21,web,regular,"Dear ShopEasy, You refunded only Rs 200 instead of Rs 1499 for order #78422.",Refund,High,tier1
+VA00473,2026-10-16 18:42,app,regular,"Hello, Notifications keep coming for an order #52827 that was delivered last week.",Technical Bug,Low,tier1
+VA00489,2026-10-16 19:24,app,plus,The tracking for purchase #83968 has not updated for 10 days Where is my kurta set? Please help,Delivery,Medium,tier2
+VA00186,2026-10-16 23:04,web,regular,"Great, my booking #86650 is on a world tour, 2 days and counting. Fantastic delivery.",Delivery,Medium,tier3
+VA00250,2026-10-16 23:56,web,regular,i want to change my saved card details used for payments,Billing,Low,tier2
+VA00498,2026-10-17 00:48,app,plus,"Dear ShopEasy, Can I change the delivery address for order #66475 to my office in Vijayawada? Please help.",Delivery,Low,tier1
+VA00104,2026-10-17 00:58,app,regular,"Dear ShopEasy, Delivery partner marked order #48965 as delivered but I never got it.",Delivery,High,tier1
+VA00226,2026-10-17 02:05,web,regular,"Good morning, I was charged twice for booking #49597. Rs 2199 was cut two times from my Axis account.",Billing,High,tier1
+VA00203,2026-10-17 04:27,app,plus,"my couon was applied but the final amount charged is rs 799, which is wrong. waiting for your reply.",Billing,Medium,tier2
+VA00099,2026-10-17 04:43,web,plus,Your customer care number is always busy. Is there any toher way t reach you?,Other,Medium,tier2
+VA00057,2026-10-17 06:22,email,regular,Can I change the delivery address for order #80963 to my office in Nagpur?,Delivery,Low,tier1
+VA00025,2026-10-17 07:00,chat,regular,"Sir, Checkout button is not working on the website, I tried Chrome and Firefox.",Technical Bug,High,tier1
+VA00372,2026-10-17 15:05,chat,regular,Delivery partner marked order #84768 as delivered but I never received it. Contact me at ravi96@gmail.com.,Delivery,High,tier1
+VA00276,2026-10-17 16:36,chat,regular,Why was a convenience fee of Rs 49 added to my booking #77791? It was not shown before payment.,Billing,Medium,tier1
+VA00020,2026-10-17 18:22,web,regular,Superb! Delivered status and no parcel. Is it invisible? Kindly check.,Delivery,High,tier3
+VA00491,2026-10-17 18:28,web,regular,"Thank you for the quick help yesterday, the support agent was very nice. Thanks.",Other,Low,tier1
+VA00296,2026-10-17 21:24,email,plus,Payment page shows error 500 adn I cannot place any order. Thanks.,Technical Bug,High,tier2
+VA00427,2026-10-18 00:11,email,regular,"Dear ShopEasy, Wow, charged twice AGAIN for order #89206. Amazing service as always.",Billing,High,tier3
+VA00028,2026-10-18 00:18,email,plus,wher ismy oredr,Delivery,Medium,tier2
+VA00311,2026-10-18 01:32,chat,regular,Can I get a GST invoice for my order #56846? I need it for office reimbursement.,Billing,Low,tier1
+VA00219,2026-10-18 02:54,email,regular,"I want to return the office chair, it does not fit. How do I start a return? Kindly check.",Refund,Low,tier1
+VA00189,2026-10-18 04:50,email,regular,i want to change my saved card details used for payments,Billing,Low,tier2
+VA00325,2026-10-18 06:18,chat,regular,"Sir, The app crashes every time I open the cart page.",Technical Bug,Medium,tier1
+VA00101,2026-10-18 10:55,email,regular,"Hi support, yoga mat return cheyyali, size saripoledu.",Refund,Low,tier3
+VA00009,2026-10-18 11:08,email,regular,Someone made three purchases with my saved card without my permission. Total Rs 1299. Please block it.,Billing,Urgent,tier1
+VA00130,2026-10-18 13:09,email,regular,"I want to return the yoga mat, it does not fit. How do I start a return?",Refund,Low,tier1
+VA00123,2026-10-18 13:27,chat,plus,I forgot my password nad the reset link is not coming to kira3n8@gmail.com.,Account/Login,Medium,tier2
+VA00390,2026-10-18 19:22,app,regular,"Sir, You refunded only Rs 200 instead of Rs 499 for order #94536.",Refund,High,tier1
+VA00015,2026-10-18 19:43,email,plus,"Hi support, My order #41575 was supposed to reach me 5 days ago and it has still not come.",Delivery,Medium,tier1
+VA00433,2026-10-18 20:42,app,regular,can i mergemy two accounts into noe?,Account/Login,Low,tier2
+VA00245,2026-10-18 20:52,email,plus,"Dear ShopEasy, I want to update my phone number from my old number to 9612338888.",Account/Login,Low,tier1
+VA00293,2026-10-18 22:35,chat,plus,"Hello team, Mera backpack abhi tak nahi aaya, tracking bhi update nahi ho raha. Thanks.",Delivery,Medium,tier3
+VA00107,2026-10-18 23:41,chat,regular,"Great, my order #36142 is on a world tour, 5 days and counting. Fantastic delivery. Kindly check.",Delivery,Medium,tier3
+VA00301,2026-10-18 23:46,chat,regular,where iss my ordr,Delivery,Medium,tier2
+VA00051,2026-10-19 00:31,chat,regular,"Login with Google is not working, it keeps going back to the sign-in page.",Account/Login,Medium,tier2
+VA00061,2026-10-19 03:06,app,plus,notifications keep coming for an order #19191 that was delivered last week,Technical Bug,Low,tier2
+VA00034,2026-10-19 04:28,web,regular,Password bhool gaya aur reset link nahi aa raha.,Account/Login,Medium,tier3
+VA00363,2026-10-19 04:36,web,regular,"Nice update, now the app crashes faster than before.",Technical Bug,Medium,tier3
+VA00201,2026-10-19 06:04,email,plus,You refunded only Rs 200 instead of Rs 2199 for order #46588.,Refund,High,tier1
+VA00185,2026-10-19 07:40,email,regular,My return pickup for order #4020 was cancelled thre timess I want my money back,Refund,High,tier2
+VA00426,2026-10-19 07:43,email,regular,errrro 500,Technical Bug,Medium,tier2
+VA00386,2026-10-19 08:32,app,regular,"Hello team, Superb! Delivered status and no parcel. Is it invisible? Waiting for your reply.",Delivery,High,tier3
+VA00404,2026-10-19 08:52,app,regular,"Hi, I want to return the saree, it does not fit. How do I start a return? Contact me at sneha65@gmail.com.",Refund,Low,tier1
+VA00052,2026-10-19 09:45,app,regular,"Hello team, Can I get the refund as store credit instead of bank transfer?",Refund,Low,tier1
+VA00174,2026-10-19 10:06,email,regular,"Namaste, Login with Google is not working, it keeps going back to the sign-in page.",Account/Login,Medium,tier1
+VA00162,2026-10-19 10:50,web,regular,"Namaste, I received someone else's package instead of my smart watch.",Delivery,Medium,tier1
+VA00275,2026-10-19 11:16,email,regular,I returned the smart watch 3 days ago but the refund of Rs 799 has not come yet. Please help.,Refund,Medium,tier1
+VA00482,2026-10-19 11:47,web,regular,Dark mode text is not readable on the order details screen. I need this solved immediately.,Technical Bug,Medium,tier1
+VA00305,2026-10-19 13:08,email,regular,I got someone else's package instead of my bluetooth earbuds.,Delivery,Medium,tier2
+VA00343,2026-10-19 13:21,app,plus,My order #94754 was supposed to arrive 8 days ago and it has still not come.,Delivery,Medium,tier1
+VA00323,2026-10-19 16:10,web,regular,You refunded only Rs 200 instead of Rs 1499 for order #88677. Waiting for your reply.,Refund,High,tier1
+VA00225,2026-10-19 16:36,chat,plus,return pickup cancelled fix this now.,Refund,High,tier2
+VA00487,2026-10-19 19:23,chat,regular,"Good morning, Payment failed but money got debited from SBI. booking #99089 is not showing in my account.",Billing,High,tier1
+VA00304,2026-10-19 20:20,email,regular,Search results show wrong products when I search for running shoes.,Technical Bug,Low,tier2
+VA00389,2026-10-19 20:32,web,regular,"Sir, The app is very slow after the latest update and images do not load.",Technical Bug,Medium,tier1
+VA00194,2026-10-20 00:45,email,regular,i received someone else's package instead of my yoga mat waiting for your reply,Delivery,Medium,tier2
+VA00270,2026-10-20 00:46,chat,regular,"Hi, So happy your helpline is always busy, very helpful.",Other,Medium,tier3
+VA00266,2026-10-20 00:51,web,plus,"Hi support, What is the expected delivery date for Vijayawada? I want to order a yoga mat.",Delivery,Low,tier1
+VA00103,2026-10-20 04:53,app,regular,wuold like refund,Refund,Medium,tier2
+VA00135,2026-10-20 04:59,web,plus,retunr pickup cancelled,Refund,Medium,tier2
+VA00155,2026-10-20 08:10,email,regular,The tracking for booking #99029 has not updated for 5 days. Where is my pressure cooker? Kindly check.,Delivery,Medium,tier1
+VA00096,2026-10-20 09:54,email,regular,i would like to update my phone number from my old number to 9582642843,Account/Login,Low,tier2
+VA00141,2026-10-20 12:15,email,regular,"My coupon was applied but the final amount charged is Rs 799, which is wrong. Kindly check.",Billing,Medium,tier1
+VA00143,2026-10-20 13:42,email,plus,"Great, my order #37759 is on a world tour, 9 days and counting. Fantastic delivery.",Delivery,Medium,tier3
+VA00393,2026-10-20 14:48,web,regular,Can I change the delivery address for order #72649 to my office in Vijayawada?,Delivery,Low,tier1
+VA00177,2026-10-20 15:22,chat,regular,tracking not updating waiting for your reply,Delivery,Medium,tier2
+VA00334,2026-10-20 15:26,web,regular,Search results show incorrect products when I search for saree.,Technical Bug,Low,tier1
+VA00077,2026-10-20 20:13,app,regular,"Good morning, I want to return the smart watch, it does not fit. How do I start a return?",Refund,Low,tier1
+VA00246,2026-10-20 23:09,email,regular,"Sir, Bill lo extra Rs 49 enduku add chesaru? Mundu cheppaledu.",Billing,Medium,tier3
+VA00037,2026-10-21 00:47,email,plus,"Sir, Can I get the refund as store credit instead of bank transfer? My rent is due tomorrow and I need this money.",Refund,Medium,tier1
+VA00460,2026-10-21 01:11,app,regular,How long does a refund take to reach a Kotak account? Fix this NOW.,Refund,Medium,tier1
+VA00082,2026-10-21 03:45,app,regular,tracking not updating,Delivery,Medium,tier2
+VA00247,2026-10-21 05:05,chat,regular,My return pickup for order #65364 was cancelled three times I want my moneyback,Refund,High,tier2
+VA00387,2026-10-21 06:49,web,plus,Is cash on delivery available in Nagpur?,Other,Low,tier1
+VA00272,2026-10-21 08:26,email,plus,"Hi, Notifications keep coming for an order #36708 that was delivered last week. Contact me at priya87@gmail.com.",Technical Bug,Low,tier1
+VA00258,2026-10-21 10:34,email,regular,Can I merge my two accounts into one? Kindly check.,Account/Login,Low,tier2
+VA00014,2026-10-21 11:00,email,regular,"Address change cheyyali Bengaluru ki, order #36881. Please help.",Delivery,Low,tier3
+VA00383,2026-10-21 12:18,chat,regular,"Namaste, Dark mode text is not readable on the order details screen.",Technical Bug,Low,tier1
+VA00249,2026-10-21 15:05,web,regular,"How do  I delte my account permannently? This is an emergency, please call me on 9300734642.",Account/Login,Medium,tier2
+VA00064,2026-10-21 16:08,email,plus,can i get a gst invoice for y order #13826? i need it for office reimbursement please fix this today it is vrey urent,Billing,Medium,tier2
+VA00133,2026-10-21 16:57,web,plus,can i change the delivery address for order #34742to my office in guntur?,Delivery,Low,tier2
+VA00164,2026-10-21 17:03,chat,regular,redd pls,Refund,Medium,tier2
+VA00268,2026-10-21 22:03,app,regular,"Namaste, What is the expected delivery date for Vijayawada? I need to purchase a mixer grinder. Please help.",Delivery,Low,tier1
+VA00175,2026-10-21 23:48,chat,plus,"Good morning, Can I get a GST invoice for my order #85667? I need it for office reimbursement. Waiting for your reply.",Billing,Low,tier1
+VA00452,2026-10-22 00:17,email,plus,"Hi, Thank you for the quick help yesterday, the support agent was very nice. I need this solved immediately.",Other,Medium,tier1
+VA00161,2026-10-22 04:20,chat,regular,How long does a refund take to reach a Kotak account?,Refund,Low,tier1
+VA00190,2026-10-22 04:59,chat,plus,"Namaste, Address change cheyyali Vijayawada ki, order #56804. Please help.",Delivery,Low,tier3
+VA00006,2026-10-22 05:54,app,regular,The box of order #32123 was open and the office chair was missing.,Delivery,High,tier1
+VA00397,2026-10-22 06:06,app,regular,"Dear ShopEasy, Great, my order #57956 is on a world tour, 11 days and counting. Fantastic delivery.",Delivery,Medium,tier3
+VA00105,2026-10-22 07:33,app,regular,"Hello, Gift card dorukutunda? Ma chelli ki ivvali.",Other,Low,tier3
+VA00366,2026-10-22 07:36,email,plus,double payment Contact me at sneha64@gmail.com.,Billing,Medium,tier2
+VA00003,2026-10-22 07:45,email,regular,"So happy your helpline is always busy, very helpful.",Other,Medium,tier3
+VA00019,2026-10-22 08:49,web,regular,is cash on delivery available in hyderabad? thanks,Other,Low,tier2
+VA00278,2026-10-22 09:46,app,regular,The app is very slow after the latest update and images do not load.,Technical Bug,Medium,tier1
+VA00029,2026-10-22 11:01,email,regular,"Hi, Warangal lo cash on delivery untunda?",Other,Low,tier3
+VA00462,2026-10-22 11:45,app,regular,"Dear ShopEasy, Seller banna hai ShopEasy pe, kisse baat karu?",Other,Low,tier3
+VA00235,2026-10-22 12:06,email,regular,the appliation crashes every time i open the cart pge.,Technical Bug,Medium,tier2
+VA00187,2026-10-22 18:15,chat,regular,My purchase #11381 was supposed to arrive 11 days ago and it has still not come,Delivery,Medium,tier2
+VA00375,2026-10-22 21:10,email,regular,My coupon was applied but the final amount hcred is Rs 499 which is wrong Contact me at priya15@gmailcom,Billing,Medium,tier2
+VA00341,2026-10-22 21:45,app,regular,"Hi, It has been 30 days and my refund of Rs 999 is still pending. This is my salary cash.",Refund,Urgent,tier1
+VA00499,2026-10-22 22:55,web,plus,"Love how my Rs 1499 just vanished from GPay. Great job, ShopEasy.",Billing,High,tier3
+VA00243,2026-10-22 23:20,chat,regular,what is the expected delivery date for warangal? i want to order a phone case. kindly check.,Delivery,Low,tier2
+VA00485,2026-10-23 00:40,app,regular,Account delete kaise karu?,Account/Login,Low,tier3
+VA00156,2026-10-23 05:42,chat,regular,I see orders in my account that I never placed. I think someone else is logged in.,Account/Login,Urgent,tier1
+VA00329,2026-10-23 07:18,app,regular,"Thank you for the quick help yesterday, the support agent was very nice. Thanks.",Other,Low,tier1
+VA00011,2026-10-23 12:15,app,regular,"Good morning, Dark mode text is not readable on the purchase details screen.",Technical Bug,Low,tier1
+VA00447,2026-10-23 12:24,email,regular,"Sir, Bill lo extra Rs 49 enduku add chesaru? Mundu cheppaledu.",Billing,Medium,tier3
+VA00122,2026-10-23 12:36,web,regular,can login Thanks,Account/Login,Medium,tier2
+VA00342,2026-10-23 14:47,web,regular,"Dear ShopEasy, Address change cheyyali Warangal ki, order #63644.",Delivery,Low,tier3
+VA00456,2026-10-23 14:54,web,plus,"Wow, charged twice AGAIN for order #25636. Amazing service as always.",Billing,High,tier3
+VA00479,2026-10-23 15:01,chat,regular,kindy addm ore sizes fo rthe laptop bag fix this now,Other,Medium,tier2
+VA00420,2026-10-23 15:39,email,regular,"Dear ShopEasy, Your customer care number is always busy. Is there any other way to reach you?",Other,Medium,tier1
+VA00256,2026-10-23 17:33,web,regular,"Namaste, Order #41337 ki payment rendu sarlu cut ayyindi, Rs 1299 rendu times debit ayyindi. Waiting for your reply.",Billing,High,tier3
+VA00471,2026-10-23 21:41,web,regular,order not came thanks.,Delivery,Medium,tier2
+VA00360,2026-10-24 01:02,email,regular,How long does a refund take to reach a Axis account?,Refund,Low,tier1
+VA00365,2026-10-24 03:54,app,regular,My accout got blocked after I entered the wrong passwor Please unblock it,Account/Login,Medium,tier2
+VA00475,2026-10-24 06:25,chat,regular,want refud,Refund,Medium,tier2
+VA00260,2026-10-24 07:21,app,regular,"Order #64247 inka raaledu, 6 days aindi.",Delivery,Medium,tier3
+VA00451,2026-10-24 08:35,app,regular,"Hello, Payment page shows error 500 and I cannot place any booking. Please help.",Technical Bug,High,tier1
+VA00109,2026-10-24 12:52,web,regular,"Hi support, OTP raavatledu, login avvatledu. Contact me at anil21@gmail.com.",Account/Login,Medium,tier3
+VA00458,2026-10-24 16:28,app,plus,checkout no working,Technical Bug,Medium,tier2
+VA00050,2026-10-24 18:18,email,regular,Your customer care number is always busy. Is there any other way to reach you?,Other,Medium,tier1
+VA00378,2026-10-24 18:43,email,plus,"Namaste, My order #12107 was supposed to come 4 days ago and it has still not come.",Delivery,Medium,tier1
+VA00354,2026-10-24 18:57,chat,regular,"Namaste, Payment failed but cash got debited from ICICI. booking #94951 is not showing in my account.",Billing,High,tier1
+VA00494,2026-10-24 20:05,web,regular,money debtiedd rder not placed,Billing,Medium,tier2
+VA00322,2026-10-24 23:50,email,regular,The tracking for booking #50788 has not updated for 2 days. Where is my kurta set?,Delivery,Medium,tier1
+VA00054,2026-10-25 00:42,chat,regular,"Sir, I want to become a seller on ShopEasy. Who should I contact?",Other,Low,tier1
+VA00259,2026-10-25 04:28,email,plus,My invoice for order #78576 shows Rs 799 but the pric on the app was olwer. Pleaes correct the bill.,Billing,Medium,tier2
+VA00254,2026-10-25 05:07,email,regular,"Hi support, My return pickup for order #32063 was cancelled three times. I want my money back. Kindly check.",Refund,High,tier1
+VA00121,2026-10-25 06:11,chat,plus,"Hello, So happy your helpline is always busy, very helpful.",Other,Medium,tier3
+VA00196,2026-10-25 06:45,app,regular,Wishlist items disappear after I log out and log in again.,Technical Bug,Medium,tier1
+VA00116,2026-10-25 07:00,app,plus,You refunded only Rs 200 instead of Rs 199 for purchase #66665. Fix this NOW.,Refund,Urgent,tier1
+VA00421,2026-10-25 09:10,app,regular,"Wow, charged twice AGAIN for order #74114. Amazing service as always.",Billing,High,tier3
+VA00212,2026-10-25 14:24,app,regular,Notifications keep coming for an order #88213 that was delivered last week.,Technical Bug,Low,tier1
+VA00444,2026-10-25 14:59,email,plus,Search results show wrongproducts whenn I search for waetr bottle.,Technical Bug,Low,tier2
+VA00242,2026-10-25 17:10,email,regular,"Dear ShopEasy, Please explain the extra charges in my last bill for order #36591. Contact me at anil26@gmail.com.",Billing,Low,tier1
+VA00163,2026-10-25 19:05,email,plus,"Sir, Can I change the delivery address for order #67956 to my office in Warangal?",Delivery,Low,tier1
+VA00384,2026-10-25 19:07,chat,regular,"Sir, EMI option was selected but full amount Rs 349 was charged on my credit card. This is an emergency, please call me on 9511765843.",Billing,Urgent,tier1
+VA00333,2026-10-25 19:49,email,regular,you refunded only rs 200 instead of rs 1299 for order #69215.,Refund,High,tier2
+VA00287,2026-10-25 21:15,app,regular,"Namaste, My invoice for order #52486 shows Rs 799 but the price on the app was lower. pls correct the bill.",Billing,Medium,tier1
+VA00033,2026-10-25 21:29,email,regular,What is the expected delivery date for Chennai? I want to order a pressure cooker.,Delivery,Low,tier1
+VA00195,2026-10-25 23:03,chat,regular,"Hello, Why was a convenience fee of Rs 49 added to my order #35114? It was not shown before payment.",Billing,Medium,tier1
+VA00429,2026-10-26 00:35,email,regular,I want to change my saved card details used for payments.,Billing,Low,tier1
+VA00348,2026-10-26 00:59,chat,regular,"Hello, Address change cheyyali Hyderabad ki, purchase #58518.",Delivery,Low,tier3
+VA00093,2026-10-26 01:56,chat,plus,Please deliver order #24241 after 6 pm nobody is home in the day,Delivery,Low,tier2
+VA00024,2026-10-26 03:39,web,plus,"Hi, Great, my order #72067 is on a world tour, 5 days and counting. Fantastic delivery. Thanks.",Delivery,Medium,tier3
+VA00286,2026-10-26 03:42,web,regular,"how long does a refund take to reach a paytm account? please fix this today, it is very urgent.",Refund,Medium,tier2
+VA00467,2026-10-26 04:21,web,regular,please explain the extra charges in my last bill for order #29051.,Billing,Low,tier2
+VA00356,2026-10-26 05:30,web,regular,"Order #30451 ki payment rendu sarlu cut ayyindi, Rs 5999 rendu times debit ayyindi. Waiting for your reply.",Billing,High,tier3
+VA00434,2026-10-26 05:37,app,regular,Can I change the delivery address for order #59429 to my office in Hyderabad?,Delivery,Low,tier2
+VA00140,2026-10-26 06:53,chat,regular,"Hi support, Update tarvata app chala slow ga undi.",Technical Bug,Medium,tier3
+VA00234,2026-10-26 07:04,email,regular,my invoice for order #57179 shows rs 1299 but the price on the mobile app was lower pls correct the bill pleaes help,Billing,Medium,tier2
+VA00357,2026-10-26 09:13,chat,regular,"Hello, Refund for cancelled order #59031 is showing processed but not credited to Axis.",Refund,Medium,tier1
+VA00022,2026-10-26 09:45,email,regular,money debited order not placed i need this solved  immediaely.,Billing,High,tier2
+VA00359,2026-10-26 11:45,chat,plus,someone changed my account email and phone number my account is hacked please lock it now,Account/Login,Urgent,tier2
+VA00285,2026-10-26 12:54,app,plus,otp not coming,Account/Login,Medium,tier2
+VA00058,2026-10-26 14:32,app,regular,i was charged twice for order #45923. rs 499 was deducted two times from my axis account.,Billing,High,tier2
+VA00289,2026-10-26 14:41,app,regular,"someone chanegd my cacount email and phone nmuber. my account is hacked, pls lock it now. please help.",Account/Login,Urgent,tier2
+VA00281,2026-10-26 16:00,app,regular,Guntur lo cash on delivery untunda?,Other,Low,tier3
+VA00409,2026-10-26 19:48,email,regular,chharged twice Waitng for your reply.,Billing,Medium,tier2
+VA00465,2026-10-26 23:56,web,plus,The box of order #79648 was open and the smart watch was missing.,Delivery,High,tier1
+VA00316,2026-10-27 01:49,email,plus,My return pickup for order #40561 was cancelled three times. I want my money back.,Refund,High,tier1
+VA00395,2026-10-27 04:11,app,regular,the box of order #51997 was open and the trimmer was missing. waiting for your reply.,Delivery,High,tier2
+VA00265,2026-10-27 04:45,email,regular,Wishlist items disappear after I log out and log in again. Kindly check.,Technical Bug,Medium,tier1
+VA00102,2026-10-27 05:40,app,regular,Someone made three purchases with my saved card without my permission. Total Rs 499. Please block it.,Billing,Urgent,tier1
+VA00430,2026-10-27 09:35,web,regular,Bill lo extra Rs 49 enduku add chesaru? Mundu cheppaledu.,Billing,Medium,tier3
+VA00457,2026-10-27 10:20,web,regular,"Hello team, Can I get a GST invoice for my order #14496? I need it for office reimbursement.",Billing,Low,tier1
+VA00066,2026-10-27 12:38,app,plus,Why was a convenience fee of Rs 49 added to my order #59040? It was not shown before payment.,Billing,Medium,tier1
+VA00346,2026-10-27 13:19,web,regular,errro r500,Technical Bug,Medium,tier2
+VA00097,2026-10-27 14:46,email,regular,gift ard? please help,Other,Low,tier2
+VA00251,2026-10-27 14:59,web,regular,"i needd order #5300 delivered before my flight toorrow morning, it has medicines for my father.",Delivery,Urgent,tier2
+VA00206,2026-10-27 19:13,email,plus,plesae epxlain the extra charges in my last bill for order #90319.,Billing,Low,tier2
+VA00032,2026-10-27 19:27,chat,regular,tracking not updating,Delivery,Medium,tier2
+VA00267,2026-10-28 00:02,email,regular,"Namaste, Refund for cancelled order #48407 is showing processed but not credited to Axis.",Refund,Medium,tier1
+VA00424,2026-10-28 05:10,chat,regular,i was charged twice for purchase #60714 rs 1299 was deducted two times from my hdfc account,Billing,High,tier2
+VA00197,2026-10-28 09:27,chat,plus,My return pickup for order #85705 was cancelled three times. I want my money back.,Refund,High,tier1
+VA00417,2026-10-28 09:52,app,regular,reset password nto working,Account/Login,Medium,tier2
+VA00055,2026-10-28 10:35,web,regular,"please deliver order #25018 after 6 pm, nobody is home in the day.",Delivery,Low,tier1
+VA00079,2026-10-28 12:15,web,regular,"Thanks for the OTP that never arrives. Really secure, I can't even log in myself.",Account/Login,Medium,tier3
+VA00344,2026-10-28 15:24,web,regular,Ireturnedthe power bank 10 days ago but the refund of Rs 5999 has not come yet.,Refund,High,tier2
+VA00418,2026-10-28 15:30,app,regular,Why was a convenience fee of Rs 49 added to my order #91800? It was not shown before payment. Contact me at kiran10@gmail.com.,Billing,Medium,tier1
+VA00098,2026-10-28 18:38,email,regular,"My coupon was applied but the final amount charged is Rs 999, which is wrong.",Billing,Medium,tier1
+VA00446,2026-10-28 20:09,web,regular,"Good morning, Salary paisa hai yeh, 30 din ho gaye refund nahi aaya.",Refund,Urgent,tier3
+VA00374,2026-10-28 20:13,email,regular,do you sell gift cards? i want to gift one to my sister. my rent is due tomorrow and i need this money.,Other,Medium,tier2
+VA00193,2026-10-28 21:51,email,plus,EMI option was selected but full amount Rs 999 was charged on my credit card.,Billing,High,tier1
+VA00168,2026-10-28 22:31,web,regular,The box of order #74874 was open and the pressure cooker was missing.,Delivery,High,tier1
+VA00410,2026-10-28 22:43,email,regular,Love the new feature where checkout just doesn't work.,Technical Bug,High,tier3
+VA00496,2026-10-28 23:03,app,regular,reset password not working,Account/Login,Medium,tier2
+VA00486,2026-10-28 23:28,chat,regular,Please explain the extra charges in my last bill for order #95928.,Billing,Low,tier1
+VA00001,2026-10-28 23:59,chat,regular,Superb! Delivered status and no parcel. Is it invisible?,Delivery,High,tier3
+VA00119,2026-10-29 01:28,chat,regular,incorrect bill amt Waiting for your reply.,Billing,Medium,tier2
+VA00406,2026-10-29 02:12,web,regular,"Good morning, Great, my order #43479 is on a world tour, 2 days and counting. Fantastic delivery. Thanks.",Delivery,Medium,tier3
+VA00120,2026-10-29 02:57,email,plus,what is the expected deliverydate for nagpur? i want to purchase a smart watch. contact me at sneha13@gmailc.om.,Delivery,Low,tier2
+VA00477,2026-10-29 04:22,email,regular,"Hi, Please explain the extra charges in my last bill for order #57748. Contact me at anil67@gmail.com.",Billing,Low,tier1
+VA00171,2026-10-29 05:23,email,regular,refnnd pls Thnaks.,Refund,Medium,tier2
+VA00299,2026-10-29 07:16,web,plus,co vaiable?,Other,Low,tier2
+VA00043,2026-10-29 08:14,email,regular,i am not receiving the otp on my number 9962757816 so i cannot log in. waiting for your reply.,Account/Login,Medium,tier2
+VA00388,2026-10-29 09:11,web,regular,where is my ordert hanks,Delivery,Medium,tier2
+VA00252,2026-10-29 12:24,web,regular,The tracking for order #56947 has not updated for 3 days. Where is my phone case? Thanks.,Delivery,Medium,tier2
+VA00198,2026-10-29 13:38,chat,regular,"I want to change my saved card details used for payments. This is an emergency, please call me on 9597353742.",Billing,Medium,tier1
+VA00298,2026-10-29 18:33,chat,regular,"Namaste, The app is very slow after the latest update and images do not load.",Technical Bug,Medium,tier1
+VA00210,2026-10-29 19:40,email,regular,"Hello, Payment failed but money got debited from HDFC. Order #94867 is not showing in my account.",Billing,High,tier1
+VA00398,2026-10-29 20:29,app,regular,"kindly deliver booking #60590 after 6 pm, nobody is home in the day. waiting for your reply.",Delivery,Low,tier2
+VA00214,2026-10-29 21:01,email,regular,"Hi support, EMI option was selected but full amount Rs 1299 was charged on my credit card.",Billing,High,tier1
+VA00110,2026-10-29 21:44,web,plus,"Hi, Brilliant, 12 days and still no refund. Take your time, it's only my money. Thanks.",Refund,Medium,tier3
+VA00083,2026-10-29 22:20,chat,regular,"Sirf Rs 200 refund diya, baaki paisa kahan gaya? Order #34757.",Refund,High,tier3
+VA00362,2026-10-29 22:38,web,regular,is cash on delivery avalable inn vijayawada?,Other,Low,tier2
+VA00044,2026-10-30 01:23,email,plus,feedback,Other,Low,tier2
+VA00035,2026-10-30 02:02,app,plus,Search results show wrong products when I search for office chair.,Technical Bug,Low,tier1
+VA00413,2026-10-30 02:35,app,plus,"Hi, I need order #68364 delivered before my flight tomorrow morning, it has medicines for my father. Please help.",Delivery,Urgent,tier1
+VA00239,2026-10-30 03:20,app,plus,I want to change my saved card details used for payments.,Billing,Low,tier1
+VA00002,2026-10-30 06:45,web,regular,"Order #88620 inka raaledu, 8 days aindi.",Delivery,Medium,tier3
+VA00106,2026-10-30 07:29,web,regular,Can I get the refund as store credit instead of bank transfer?,Refund,Low,tier1
+VA00237,2026-10-30 11:03,chat,regular,"Hello team, Payment failed but cash got debited from Paytm. Order #70706 is not showing in my account.",Billing,High,tier1
+VA00385,2026-10-30 12:06,email,regular,Payment failed but cash got debited from HDFC. Order #50046 is not showing in my account.,Billing,High,tier2
+VA00038,2026-10-30 13:18,email,regular,"Good morning, Can I change the delivery address for booking #94466 to my office in Nagpur?",Delivery,Low,tier1
+VA00183,2026-10-30 16:12,web,regular,"Hello team, My account got blocked after I entered the wrong password. kindly unblock it.",Account/Login,Medium,tier1
+VA00148,2026-10-30 17:16,email,regular,"OTP raavatledu, login avvatledu.",Account/Login,Medium,tier3
+VA00415,2026-10-30 18:32,chat,regular,"Namaste, Payment failed but money got debited from SBI. purchase #73911 is not showing in my account.",Billing,High,tier1
+VA00192,2026-10-30 20:43,email,regular,"Hi, My coupon was applied but the final amount charged is Rs 5999, which is wrong.",Billing,High,tier1
+VA00112,2026-10-30 21:10,chat,regular,acountblocked Kindly chec.k,Account/Login,Medium,tier2
+VA00351,2026-10-30 21:23,email,plus,"checkout button is not working on the website, i tried chrome and firefox.",Technical Bug,High,tier2
